@@ -11,7 +11,7 @@ export const proyects = [
     id: "1",
     tittle: "QUIEN JUEGA HOY",
     description:
-      "Agenda deportiva de fútbol exclusivamente, con el fin de informar sobre los partidos de hoy y mañana, con horario argentino. Utilicé Next js 16, Typescript, Tailwind CSS y Shadcn, consumiendo API de fútbol",
+      "Agenda deportiva de fútbol exclusivamente, con el fin de informar sobre los partidos de hoy y mañana. Utilicé Next js 16, Typescript, Tailwind CSS y Shadcn, consumiendo API de fútbol",
     url: "https://quienjuegahoy.vercel.app/",
     img: "/quienjuegahoy.png",
   },
